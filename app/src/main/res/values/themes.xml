@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.UNY" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/uny_teal</item>
+        <item name="colorPrimaryVariant">@color/uny_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/uny_green</item>
+        <item name="android:navigationBarColor">@color/uny_green</item>
+    </style>
+</resources>

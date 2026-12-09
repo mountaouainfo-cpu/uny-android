@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">UNY</string>
+    <string name="offline_title">تعذّر الاتصال بالإنترنت</string>
+    <string name="offline_desc">تحقق من اتصال الهاتف بالشبكة ثم أعد المحاولة.</string>
+    <string name="retry">إعادة المحاولة</string>
+</resources>
